@@ -5,8 +5,9 @@
 [![Spring Boot 3.x](https://img.shields.io/badge/Spring%20Boot-3.x-green.svg)](https://spring.io/projects/spring-boot)
 [![MyBatis Plus](https://img.shields.io/badge/MyBatis%20Plus-3.5.x-blue.svg)](https://baomidou.com/)
 
-**[中文文档](docs/README_zh.md)**
-
+<div align="center">
+  <a href="./README.md"> &nbsp;📖English</a> &nbsp;|&nbsp; <a href="./docs/README_zh.md">📖简体中文</a>
+</div>
 A comprehensive, production-ready development standards library for Spring Boot backend projects. Designed as a skill reference for AI coding assistants (Claude Code, Cursor, Windsurf, Copilot, OpenCode) and development teams — covering RESTful API design, layered architecture, database design, exception handling, logging, performance optimization, and security best practices.
 
 ## Why Use This?

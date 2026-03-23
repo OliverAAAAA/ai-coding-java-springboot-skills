@@ -5,7 +5,10 @@
 [![Spring Boot 3.x](https://img.shields.io/badge/Spring%20Boot-3.x-green.svg)](https://spring.io/projects/spring-boot)
 [![MyBatis Plus](https://img.shields.io/badge/MyBatis%20Plus-3.5.x-blue.svg)](https://baomidou.com/)
 
-**[English](../README.md)**
+<div align="center">
+  <a href="../README.md">&nbsp; 📖English</a> &nbsp;|&nbsp;
+  <a href="./README_zh.md"> 📖简体中文</a>
+</div>
 
 一套完整的、生产级的 Spring Boot 后端项目开发规范库。专为 AI 编码助手（Claude Code、Cursor、Windsurf、Copilot、OpenCode）和开发团队设计，涵盖 RESTful API 设计、分层架构、数据库设计、异常处理、日志监控、性能优化和安全开发。
 
