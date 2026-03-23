@@ -117,9 +117,16 @@ ai-coding-java-springboot-skills/
    <img alt="Star History Chart" src="https://api.star-history.com/image?repos=OliverAAAAA/ai-coding-java-springboot-skills&type=timeline&logscale&legend=top-left" />
  </picture>
 </a>
+
 ## 贡献
 
 欢迎贡献！请提交 Issue 或 Pull Request。
+
+
+# 联系我
+  <a name="联系我"></a>  <a name="联系我"></a>
+  ![alt text](../img/gzhQr.png)
+
 
 ## 许可证
 

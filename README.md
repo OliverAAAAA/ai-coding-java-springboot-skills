@@ -123,6 +123,13 @@ ai-coding-java-springboot-skills/
 
 Contributions are welcome! Please open an issue or submit a pull request.
 
+
+
+
+# contact me
+  <a name="联系我"></a>  <a name="联系我"></a>
+  ![alt text](./img/gzhQr.png)
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
