@@ -100,9 +100,9 @@ public void createOrder(CreateOrderDTO dto) {
 
 ```java
 // 格式：{系统前缀}:{业务模块}:{类型}:{标识}
-"lumina:user:info:123"
-"lumina:group:config:gpt-4"
-"lumina:lock:order:ORD001"
+"systemCode:user:info:123"
+"systemCode:group:config:gpt-4"
+"systemCode:lock:order:ORD001"
 ```
 
 **所有缓存必须设置过期时间**：
